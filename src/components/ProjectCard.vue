@@ -4,7 +4,7 @@ defineProps({
     type: Object,
     required: true,
     validator(p) {
-      return typeof p.key === 'string' && typeof p.image === 'string' && typeof p.link === 'string'
+      return typeof p.key === 'string' && typeof p.image === 'string'
     },
   },
 })

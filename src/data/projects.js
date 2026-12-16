@@ -2,7 +2,7 @@ export const projects = [
   {
     id: 1,
     key: 'amiana',
-    image: '/images/amiana-estates.png',
+    image: '/images/amiana-estates.webp',
     link: 'https://github.com/Mustafa21102005/amiana-estates-VioletPro',
     video: '/videos/amiana-estates.mp4',
   },
@@ -16,21 +16,21 @@ export const projects = [
   {
     id: 3,
     key: 'lectura',
-    image: '/images/lectura.png',
+    image: '/images/lectura.webp',
     link: 'https://github.com/Mustafa21102005/lectura',
     video: '/videos/lectura.mp4',
   },
   {
     id: 4,
     key: 'bmh',
-    image: '/images/bmh.png',
+    image: '/images/bmh.webp',
     link: 'https://github.com/Mustafa21102005/book-my-hotel',
     video: '/videos/book-my-hotel.mp4',
   },
   {
     id: 5,
     key: 'maillard',
-    image: '/images/maillard.png',
+    image: '/images/maillard.webp',
     link: 'https://github.com/Mustafa21102005/restaurant-reservation-system',
   },
   {
@@ -52,7 +52,7 @@ export const projects = [
   {
     id: 8,
     key: 'cleancare',
-    image: '/images/clean-care.png',
+    image: '/images/clean-care.webp',
     demo: 'https://clean-care-riyadh.com/',
     video: '/videos/clean-care.mp4',
   },

@@ -1,4 +1,5 @@
 <script setup>
+import { ref, watch } from 'vue'
 import { useModalEscape } from '@/composables/useModalEscape'
 
 const props = defineProps({
@@ -11,6 +12,15 @@ const emit = defineEmits(['close'])
 useModalEscape(
   () => props.open,
   () => emit('close'),
+)
+
+const videoFailed = ref(false)
+const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches
+
+// Give every newly opened project a fresh try
+watch(
+  () => props.open,
+  () => (videoFailed.value = false),
 )
 </script>
 
@@ -33,7 +43,23 @@ useModalEscape(
       </button>
 
       <div class="modal-popup">
-        <img :src="project.image" :alt="$t(`work.projects.${project.key}.title`)" />
+        <div class="modal-popup__media">
+          <video
+            v-if="project.video && !videoFailed"
+            :key="project.key"
+            :src="project.video"
+            :poster="project.image"
+            :aria-label="$t(`work.projects.${project.key}.title`)"
+            :autoplay="!reduceMotion"
+            :muted="true"
+            controls
+            loop
+            playsinline
+            preload="metadata"
+            @error="videoFailed = true"
+          />
+          <img v-else :src="project.image" :alt="$t(`work.projects.${project.key}.title`)" />
+        </div>
 
         <div class="modal-popup__desc">
           <h5 :id="`modal-title-${project.key}`">
@@ -46,8 +72,9 @@ useModalEscape(
           </ul>
         </div>
 
-        <div class="modal-popup__actions">
+        <div v-if="project.link || project.demo" class="modal-popup__actions">
           <a
+            v-if="project.link"
             :href="project.link"
             class="modal-popup__details--link"
             target="_blank"
@@ -76,6 +103,7 @@ useModalEscape(
   inset: 0;
   width: 100vw;
   height: 100vh;
+  height: 100dvh;
   background: rgba(0, 0, 0, 0.9);
   display: flex;
   justify-content: center;
@@ -86,6 +114,31 @@ useModalEscape(
 .modal-close {
   inset-block-start: 4rem;
   inset-inline-end: 5rem;
+}
+
+.modal-popup {
+  width: min(92vw, 90rem);
+  max-width: none;
+  max-height: 85vh;
+  overflow-y: auto;
+}
+
+.modal-popup__media {
+  aspect-ratio: 16 / 9;
+  width: 100%;
+  background: #000;
+  overflow: hidden;
+  flex-shrink: 0;
+  margin-block-end: 2.4rem;
+}
+
+.modal-popup__media video,
+.modal-popup__media img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  object-fit: contain;
 }
 
 .modal-enter-active,
@@ -105,19 +158,27 @@ useModalEscape(
     opacity 0.25s ease;
 }
 
-.modal-enter-from .modal-popup {
-  transform: scale(0.96);
-  opacity: 0;
-}
-
+.modal-enter-from .modal-popup,
 .modal-leave-to .modal-popup {
   transform: scale(0.96);
   opacity: 0;
 }
 
 .modal-popup__actions {
+  position: absolute;
+  inset-block-start: var(--vspace-1);
+  inset-inline-start: var(--vspace-1);
   display: flex;
-  gap: 1rem;
-  align-items: center;
+  gap: 0.8rem;
+  z-index: 1;
+}
+
+.modal-popup .modal-popup__actions a {
+  position: static;
+  font-size: var(--text-xs);
+  line-height: var(--vspace-1_25);
+  padding: 0 1.2rem;
+  color: #fff;
+  background-color: rgba(0, 0, 0, 0.75);
 }
 </style>

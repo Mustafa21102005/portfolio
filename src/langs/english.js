@@ -44,18 +44,18 @@ const english = {
         link: 'Github link',
         demo: 'Project demo',
         close: 'Close',
-        notenest: {
-          title: 'Note-Nest',
+        amiana: {
+          title: 'Amiana Estates',
           description:
-            'Most note apps are overcomplicated — Note-Nest strips it back to what matters. Built with Vue 3, it lets users create, tag, and organize notes instantly, with everything persisted locally so nothing is ever lost.',
-          tags: ['Note-Taking App', 'Offline-First', 'SPA'],
+            'Luxury real estate developments lose prospective buyers when their digital presence relies on static brochures or requires developer intervention for every update. Amiana Estates pairs a responsive public showcase for a modern residential development with a full admin dashboard — letting visitors explore residences, galleries, and amenities while administrators manage every section, photo, and inquiry without touching code.',
+          tags: ['Real Estate Platform', 'Custom CMS', 'Full Stack'],
           category: 'Web App',
         },
-        scantrack: {
-          title: 'Scan-Track',
+        clienttracker: {
+          title: 'Client Tracker',
           description:
-            'Manual attendance tracking in universities wastes time and invites errors. ScanTrack replaces the paper process with a scan-based system that records, tracks, and reports attendance automatically.',
-          tags: ['Attendance System', 'University Tool', 'Web App'],
+            'Managing client follow-ups, post-launch edits, and payments across spreadsheets quickly leads to missed deadlines and lost revenue. Client Tracker solves this with a centralized management system — linking clients, companies, projects, private attachments, and paid edits with revenue analytics, follow-up alerts, and exact-match Excel exports.',
+          tags: ['CRM & Billing', 'Laravel + Vue', 'Full Stack'],
           category: 'Web App',
         },
         lectura: {
@@ -92,6 +92,13 @@ const english = {
             'Every project reinvents attendance tracking from scratch, usually with the same security gaps — reusable codes, no expiry, no protection against duplicate scans. Laravel Checkin solves this once: an open-source package that issues signed, single-use, time-limited check-in tokens for any Eloquent model, published on Packagist and verified with automated tests across every supported PHP and Laravel version.',
           tags: ['Laravel Package', 'Open Source', 'Composer'],
           category: 'Open Source Package',
+        },
+        cleancare: {
+          title: 'Clean Care',
+          description:
+            'Local service companies often struggle to stand out online when customers cannot see real proof of their work quality or request quotes easily. Clean Care solves this with a bilingual (Arabic/English) company website for a Riyadh residential cleaning business — showcasing real field work videos, specialized equipment, service breakdowns, and instant WhatsApp and phone quote flows.',
+          tags: ['Company Website', 'Bilingual (AR/EN)', 'Lead Generation'],
+          category: 'Web App',
         },
       },
     },

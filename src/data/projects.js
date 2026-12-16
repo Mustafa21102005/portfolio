@@ -1,28 +1,31 @@
 export const projects = [
   {
     id: 1,
-    key: 'notenest',
-    image: '/images/note-nest.png',
-    link: 'https://github.com/Mustafa21102005/note-nest',
-    demo: 'https://mustafa21102005.github.io/note-nest/',
+    key: 'amiana',
+    image: '/images/amiana-estates.png',
+    link: 'https://github.com/Mustafa21102005/amiana-estates-VioletPro',
+    video: '/videos/amiana-estates.mp4',
   },
   {
     id: 2,
-    key: 'scantrack',
-    image: '/images/scan-track.png',
-    link: 'https://github.com/Mustafa21102005/scantrack',
+    key: 'clienttracker',
+    image: '/images/client-tracker.png',
+    link: 'https://github.com/Mustafa21102005/client-tracker-VioletPro',
+    video: '/videos/client-tracker.mp4',
   },
   {
     id: 3,
     key: 'lectura',
     image: '/images/lectura.png',
     link: 'https://github.com/Mustafa21102005/lectura',
+    video: '/videos/lectura.mp4',
   },
   {
     id: 4,
     key: 'bmh',
     image: '/images/bmh.png',
     link: 'https://github.com/Mustafa21102005/book-my-hotel',
+    video: '/videos/book-my-hotel.mp4',
   },
   {
     id: 5,
@@ -36,6 +39,7 @@ export const projects = [
     image: '/images/fakegen.png',
     link: 'https://github.com/Mustafa21102005/FakeGen',
     demo: 'https://fakegen.infinityfreeapp.com/',
+    video: '/videos/fakegen.mp4',
   },
   {
     id: 7,
@@ -43,5 +47,13 @@ export const projects = [
     image: '/images/laravel-checkin.png',
     link: 'https://github.com/Mustafa21102005/laravel-checkin',
     demo: 'https://laravel-checkin.alwaysdata.net/',
+    video: '/videos/checkin.mp4',
+  },
+  {
+    id: 8,
+    key: 'cleancare',
+    image: '/images/clean-care.png',
+    demo: 'https://clean-care-riyadh.com/',
+    video: '/videos/clean-care.mp4',
   },
 ]

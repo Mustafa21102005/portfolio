@@ -26,9 +26,6 @@ export default defineConfig({
               'https://mustafa-azmi.netlify.app',
             ),
         )
-
-        // Saves the prerendered output as index-root.html
-        renderedRoute.outputPath = 'index-root.html'
       },
     }),
   ],

@@ -29,3 +29,5 @@ watch(
   },
   { immediate: true },
 )
+
+document.dispatchEvent(new Event('custom-render-trigger'))
